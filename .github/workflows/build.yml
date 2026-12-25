@@ -9,7 +9,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
-      - uses: android-actions/setup-android@v3
+          
       - run: unzip -q GameTuner.zip
       - run: chmod +x gradlew && ./gradlew :tweaks-engine:test :app:assembleDebug
         working-directory: GameTuner
